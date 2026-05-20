@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Vercel 部署时排除本地 SQLite 相关依赖
+  serverExternalPackages: ["@libsql/client"],
 };
 
 export default nextConfig;
